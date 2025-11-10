@@ -12,6 +12,8 @@ Modern systems produce transformations faster than humans can verify them. The r
 
 ## Repository Map
 
+- `docs/foundations/`
+  - `calculus-of-time.md` — theoretical basis for network time and trust dynamics.
 - `docs/principles/`
   - `conscious-mathematics.md` — manifesto and core principles.
   - `wisdom-gap.md` — the law balancing transformation and verification.

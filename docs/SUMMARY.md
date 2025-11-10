@@ -1,12 +1,15 @@
 # Documentation Map
 
+## Foundations
+- [The Calculus of Time](foundations/calculus-of-time.md)
+
 ## Principles
 - [Conscious Mathematics](principles/conscious-mathematics.md)
 - [The Wisdom Gap](principles/wisdom-gap.md)
 
 ## Patterns
-- [The Law of Missingness](../docs/patterns/law-of-missingness.md)
-- [The Asymptote of Attention](../docs/patterns/asymptote-of-attention.md)
+- [The Law of Missingness](patterns/law-of-missingness.md)
+- [The Asymptote of Attention](patterns/asymptote-of-attention.md)
 
 ## Reference
 - [Glossary](../glossary.md)
